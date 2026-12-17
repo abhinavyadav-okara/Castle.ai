@@ -39,6 +39,20 @@ const sourceSans = Source_Sans_3({
 export const metadata = {
   title: "Castle.ai",
   description: "Your move, powered by AI",
+  metadataBase: new URL("https://castle-ai.vercel.app"),
+  openGraph: {
+    type: "website",
+    url: "/",
+    title: "Castle.ai",
+    description: "Your move, powered by AI",
+    siteName: "Castle.ai",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary",
+    title: "Castle.ai",
+    description: "Your move, powered by AI",
+  },
   icons: {
     icon: "/favicon.ico", // Updated path
     shortcut: "/favicon.ico",
