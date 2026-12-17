@@ -29,6 +29,24 @@ const TypingAnimation = ({ text, className }) => {
   );
 };
 
+const BASE_URL = "https://castle-ai.vercel.app";
+
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Castle.ai",
+    url: BASE_URL,
+    description: "Your move, powered by AI",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Castle.ai",
+    url: BASE_URL,
+  },
+];
+
 export default function Home() {
   const [view, setView] = useState("initial");
   const [email, setEmail] = useState("");
@@ -190,6 +208,12 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen items-center justify-center">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="flex flex-row items-center justify-center space-x-12 w-full max-w-6xl">
         <motion.div
           className={`${
