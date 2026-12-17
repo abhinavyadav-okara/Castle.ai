@@ -1,5 +1,19 @@
 export const posts = [
   {
+    slug: "sandbox-token-e2e-test",
+    title: "Sandbox token E2E test (safe to close)",
+    excerpt: "Internal test article for the publishing sandbox. Safe to close without merging.",
+    date: "December 17, 2026",
+    author: "Metaschool Team",
+    readTime: "1 min read",
+    category: "Announcement",
+    image: "/images/fork-and-ship-ai-app.png",
+    content: [
+      { type: "heading", text: "Sandbox token E2E test" },
+      { type: "paragraph", text: "This post was published by an internal test of the article publishing sandbox. Please close this PR without merging." }
+    ]
+  },
+  {
     slug: "t3-stack-vs-castle-ai-which-template-better-ai-apps-2026",
     title: "T3 Stack vs Castle.ai: Which Template Is Better for AI Apps in 2026?",
     excerpt: "You want to build an AI app. You've heard of T3 Stack. Someone mentioned Castle.ai. Here's exactly what each template gives you, where each one falls short, and which one actually fits your project in 2026.",
